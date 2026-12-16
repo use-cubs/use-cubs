@@ -18,9 +18,15 @@ A Linux computer in the cloud that stays on, with your coding agents already on 
 - **A file browser.** Open, upload, rename and download files. Images show in place.
 - **SSH and backups.** Connect from your own terminal, or download the whole home folder as one archive.
 - **Billed by the second.** Pause the computer and you pay for the disk only.
+- **Your editor, your browser.** Open the computer in VS Code, Cursor or Claude, and see a dev server's port at its own private address.
+- **A Mac app.** Your computers in their own window, outside the browser. Light and dark themes included.
 
 <p align="center">
   <img src="assets/new-terminal.png" alt="Starting a terminal, an agent or a dev server in a chosen folder" width="100%">
 </p>
 
-[usecubs.com](https://usecubs.com) · [hi@usecubs.com](mailto:hi@usecubs.com)
+## What's new
+
+Every update we ship is written up on the [News page](https://usecubs.com/news/).
+
+[usecubs.com](https://usecubs.com) · [News](https://usecubs.com/news/) · [@use_cubs on X](https://x.com/use_cubs) · [hi@usecubs.com](mailto:hi@usecubs.com)
