@@ -19,7 +19,7 @@ A Linux computer in the cloud that stays on, with your coding agents already on 
 - **SSH and backups.** Connect from your own terminal, or download the whole home folder as one archive.
 - **Billed by the second.** Pause the computer and you pay for the disk only.
 - **Your editor, your browser.** Open the computer in VS Code, Cursor or Claude, and see a dev server's port at its own private address.
-- **A Mac app.** Your computers in their own window, outside the browser. Light and dark themes included.
+- **A Mac app.** Your computers in their own window, outside the browser. Light and dark themes included. [Source](https://github.com/use-cubs/cubs-mac).
 
 <p align="center">
   <img src="assets/new-terminal.png" alt="Starting a terminal, an agent or a dev server in a chosen folder" width="100%">
@@ -29,6 +29,12 @@ A Linux computer in the cloud that stays on, with your coding agents already on 
 
 Every update we ship is written up on the [News page](https://usecubs.com/news/).
 
-Latest: [Off-site backups, a quieter Files bar, and Cubs on phones](https://usecubs.com/news/backups-files-phones/) (Dec 17).
+Latest: [$CUBS is live on Robinhood Chain](https://usecubs.com/news/cubs-token-live/) (Dec 17).
+
+## Open source
+
+- [cubs-mac](https://github.com/use-cubs/cubs-mac): the Cubs app for Mac, and the script that builds it.
+
+The service itself (the web app, billing and the computers) is closed source. What is published here is code that runs on your own machine, so you can read it before you install it.
 
 [usecubs.com](https://usecubs.com) · [News](https://usecubs.com/news/) · [@use_cubs on X](https://x.com/use_cubs) · [hi@usecubs.com](mailto:hi@usecubs.com)
