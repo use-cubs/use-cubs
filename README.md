@@ -31,6 +31,22 @@ Every update we ship is written up on the [News page](https://usecubs.com/news/)
 
 Latest: [$CUBS is live on Robinhood Chain](https://usecubs.com/news/cubs-token-live/) (Dec 17).
 
+## $CUBS
+
+<p align="center">
+  <a href="https://usecubs.com/token/"><img src="assets/cubs-token.png" alt="$CUBS, live on Robinhood Chain, launched via Pons" width="100%"></a>
+</p>
+
+The community token of Cubs, launched on 17 December 2026 via Pons on Robinhood Chain.
+
+```
+0xf2883cc7f288d249eb8d707592bf262bc823b67c
+```
+
+Always check the address against [usecubs.com/token](https://usecubs.com/token/) or [@use_cubs](https://x.com/use_cubs) before you buy. Cubs computers are paid for with credit today; paying with $CUBS, at a discount, is [planned](https://usecubs.com/news/pay-with-cubs-token/) and not live yet. Not financial advice.
+
+[Trade on Pons](https://ponsfamily.com/launchpad/0xf2883cc7f288d249eb8d707592bf262bc823b67c) · [Chart](https://dexscreener.com/robinhood/0x5959f5265836bed3b3fb9105e785a00e8cf619e44f228e1f35392c149b3f13eb) · [Explorer](https://robinhoodchain.blockscout.com/token/0xf2883cc7f288d249eb8d707592bf262bc823b67c)
+
 ## Open source
 
 - [cubs-mac](https://github.com/use-cubs/cubs-mac): the Cubs app for Mac, and the script that builds it.
