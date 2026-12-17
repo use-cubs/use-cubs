@@ -29,4 +29,6 @@ A Linux computer in the cloud that stays on, with your coding agents already on 
 
 Every update we ship is written up on the [News page](https://usecubs.com/news/).
 
+Latest: [Off-site backups, a quieter Files bar, and Cubs on phones](https://usecubs.com/news/backups-files-phones/) (Dec 17).
+
 [usecubs.com](https://usecubs.com) · [News](https://usecubs.com/news/) · [@use_cubs on X](https://x.com/use_cubs) · [hi@usecubs.com](mailto:hi@usecubs.com)
