@@ -60,8 +60,9 @@ The contract's source and address are published before paying opens. Details in 
 
 ## Open source
 
+- [cubs-app](https://github.com/use-cubs/cubs-app): the website and docs, the app's client code, what runs on every Cubs computer, the Mac app and the $CUBS payment contract.
 - [cubs-mac](https://github.com/use-cubs/cubs-mac): the Cubs app for Mac, and the script that builds it.
 
-The service itself (the web app, billing and the computers) is closed source. What is published here is code that runs on your own machine, so you can read it before you install it.
+The billing and payment server is going through an outside security review and will be published once its fixes are in.
 
 [usecubs.com](https://usecubs.com) · [News](https://usecubs.com/news/) · [@use_cubs on X](https://x.com/use_cubs) · [hi@usecubs.com](mailto:hi@usecubs.com)
