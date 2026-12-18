@@ -47,13 +47,12 @@ Always check the address against [usecubs.com/token](https://usecubs.com/token/)
 
 **Tokenomics:** 1,000,000,000 supply, fixed. No presale, no team tokens (the deployer's launch buy was [burned](https://robinhoodchain.blockscout.com/tx/0x24bed7f79d4b34c16af4ee10e87ae867f41a3516855fea7721fe2e36fe8dbb76)). The contract has no owner: nobody can mint, pause or change fees.
 
-**Coming next: pay for Cubs with $CUBS, 25% off.** Not live yet. Payments will go to a Cubs payment contract that splits each one:
+**Coming next: pay for Cubs with $CUBS, 25% off.** Not live yet. Payments will go to a Cubs payment contract with no owner that splits each one:
 
 | Share | Goes to |
 |---|---|
 | 25% | Burned, sent to the dead address for good |
-| 25% | Marketing: listings, campaigns, partnerships |
-| 50% | Running Cubs: the servers your computers run on |
+| 75% | The Cubs wallet (the address that deployed $CUBS), for marketing and the servers your computers run on |
 
 The contract's source and address are published before paying opens. Details in [the plan](https://usecubs.com/news/pay-with-cubs-token/) and the roadmap on [usecubs.com/token](https://usecubs.com/token/). Not financial advice.
 
